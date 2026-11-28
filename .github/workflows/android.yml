@@ -19,6 +19,6 @@ jobs:
         run: find . \( -name "*.apk" -o -name "*.aab" \) -not -path "*/node_modules/*" | head -30
       - uses: actions/upload-artifact@v4
         with:
-          name: apk
-          path: "**/build/outputs/**/*.apk"
-          if-no-files-found: warn
+          name: retro-amiga-debug-apk
+          path: android/app/build/intermediates/apk/debug/app-debug.apk
+          if-no-files-found: error
